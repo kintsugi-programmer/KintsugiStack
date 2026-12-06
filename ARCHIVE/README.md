@@ -271,49 +271,6 @@ LATER
 
 ## EXTERNAL LINKS@Kintsugi-Programmer
 
-- [KintsugiStarterPack](https://github.com/kintsugi-programmer/kintsugi-starter-pack): Kintsugi Programmer's JumpStart WebDev Templates
-- [DigitalDrzRepo](https://github.com/kintsugi-programmer/drz): डिजिटल दर्ज़ी Repository 
-- [DigitalDrz](https://digitaldrz.vercel.app/): DigitalDrz (डिजिटल दर्ज़ी) is your exclusive catalog of world-class UI/UX components, custom-built by KintsugiDevStudio.
-- [Google Fonts](https://fonts.google.com/): Highly optimized, customizable, cross-platform fonts with accessibility safety.
-- [realfavicongenerator.net](https://realfavicongenerator.net/favicon-generator/nextjs): NextJS Optimised Favicon Generator, LightHouse ++.
-- [Flaticon](https://www.flaticon.com/): Versatile and stylish collection of fancy icons.
-- [LottieFiles](https://lottiefiles.com/): Lightweight, scalable animations for modern apps—truly goated.
-- [Animata](https://animata.design/): Free & open-source animated ReactJS components.
-- [Skeleton CSS](http://getskeleton.com/): A lightweight responsive CSS boilerplate.
-- [Ant Design Skeleton](https://ant.design/components/skeleton): Prebuilt loading skeletons for Ant Design ecosystem.
-- [SyntaxUI](https://syntaxui.com/): Modern UI components and utilities for developers.
-- [MakerKit](https://makerkit.dev/): SaaS boilerplates and starter kits for rapid development.
-- [Polar](https://polar.sh/): Open-source funding platform for developers and maintainers.
-- [TweakCn / ShadCn](https://tweakcn.com/): Theme editor and components for ShadCN UI.
-- [Motion Primitives](https://motion-primitives.com/): Beautiful, animated motion components for React.
-- [Pattern Craft](https://patterncraft.fun/): Modern background patterns and gradients.
-- [Evil Charts](https://evilcharts.com/): Animated chart components for React apps.
-- [8bitcn](https://www.8bitcn.com/): Retro-style UI component library.
-- [Box Shadows (Aceternity)](https://ui.aceternity.com/tools/box-shadows): Box shadow utility for Tailwind and CSS.
-- [Tabler Icons](https://tabler.io/icons): Free set of SVG icons for web design.
-- [Recipes on Build UI](https://buildui.com/recipes): Practical animation and component recipes for React.
-- [Tympanus (Codrops)](https://tympanus.net/codrops/): Creative UI experiments, tutorials, and resources.
-- [React Scan](https://react-scan.million.dev/): Utility for analyzing React codebase structures.
-- [Radix UI](https://www.radix-ui.com/): Accessible, unstyled primitives for building design systems.
-- [Excalidraw](https://excalidraw.com/): Collaborative whiteboarding tool with a hand-drawn feel.
-- [Magic UI](https://magicui.design/docs/components/marquee): Beautiful animations for modern websites.
-- [Aeternity UI](https://ui.aceternity.com/components): Comprehensive UI components with a design system.
-- [Cursify](https://cursify.vercel.app/): Customizable cursors with engaging animations.
-- [Uiverse](https://uiverse.io/): Open-source animations and UI components.
-- [Wind UI](https://wind-ui.com/components/): Minimalist components for Tailwind CSS.
-- [Shadcn UI](https://ui.shadcn.com/): Modern design system with accessible components.
-- [PrimeReact](https://primereact.org/installation/): Rich set of UI components for React.
-- [Material Kit React](https://www.creative-tim.com/learning-lab/react/quick-start/material-kit/): Material Design components for React.
-- [Pagedone](https://pagedone.io/blocks): Reusable blocks for quick website design.
-- [Flowbite React](https://flowbite-react.com/): Tailwind-based prebuilt React components.
-- [Chakra UI](https://www.chakra-ui.com/): Accessible, modular React components.
-- [MUI](https://mui.com/core/): Popular Material Design component library for React.
-- [Awesome Loaders](https://awesome-loaders.netlify.app/): Collection of loading animations.
-- [Hover Dev](https://www.hover.dev/): Addicting, interactive, animated UI components and templates for  React,  Tailwind CSS, Framer motion logo Framer Motion & more. Copy & paste them into your code with 2 clicks.
-- [BulkCompressImages](https://imagecompressr.com/): Bulk Compress Images.
-- [WebP](https://towebp.io/): Bulk Images -> .webp converter.
-- [PNG Wing](www.pngwing.com): Lite PNG Search Engine& Free Download
-
 ## Cloudflare Tunnels
 Deploy applications from local machines using Cloudflare Tunnels.
 
@@ -334,32 +291,6 @@ cloudflared tunnel route dns my-app app.example.com
 # Start tunnel
 cloudflared tunnel run my-app
 ```
-## SSL Certificate
-*   An SSL certificate provides HTTPS (secure) rather than HTTP (insecure).
-*   Free SSL Certificate Provider Links
-    *   https://letsencrypt.org/
-    *   https://www.sslforfree.com/
-    *   https://zerossl.com/
-    *   Vercel automatically generates an **SSL certificate**.
-
-## REPOS
-- https://github.com/kintsugi-programmer
-- https://github.com/kintsugi-programmer/KintsugiStack
-- https://github.com/jlevy/the-art-of-command-line
-- https://github.com/trekhleb/javascript-algorithms/tree/master/src/data-structures/linked-list
-
----
-
-- https://github.com/public-apis/public-apis
-- https://github.com/github/gitignore
-- https://github.com/ripienaar/free-for-dev
-- https://github.com/TheAlgorithms
-- https://github.com/sindresorhus/awesome
-- https://github.com/rasbt/LLMs-from-scratch
-- https://github.com/eriklindernoren/ML-From-Scratch
-- https://github.com/GokuMohandas/Made-With-ML
-- https://github.com/sdmg15/Best-websites-a-programmer-should-visit
-- https://github.com/kamranahmedse/developer-roadmap
 
 ## Prompts
 
